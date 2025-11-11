@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questões Conhecimentos Gerais - FURB</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f0f2f5;
+            color: #333;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #2980b9;
+            margin-top: 40px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #ddd;
+        }
+        .question {
+            margin-bottom: 25px;
+            padding: 18px;
+            background-color: #f9f9f9;
+            border-left: 5px solid #3498db;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+        }
+        .question:hover {
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transform: translateY(-2px);
+        }
+        .question-number {
+            font-weight: bold;
+            color: #2c3e50;
+            font-size: 1.1em;
+        }
+        .topic {
+            font-size: 0.85em;
+            color: #7f8c8d;
+            margin-top: 5px;
+            font-style: italic;
+        }
+        .answer {
+            margin-top: 12px;
+            padding: 12px;
+            background-color: #e8f4fc;
+            border-radius: 5px;
+            border-left: 3px solid #2980b9;
+            display: none;
+        }
+        .show-answer {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            font-size: 0.9em;
+            transition: background-color 0.3s;
+        }
+        .show-answer:hover {
+            background-color: #2980b9;
+        }
+        .toggle-all {
+            display: block;
+            margin: 20px auto;
+            background-color: #2c3e50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: background-color 0.3s;
+        }
+        .toggle-all:hover {
+            background-color: #1a252f;
+        }
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            color: #7f8c8d;
+            font-size: 0.9em;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+        }
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+            h1 {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Questões sobre Conhecimentos Gerais - FURB</h1>
+        
+        <button class="toggle-all" onclick="toggleAllAnswers()">Mostrar/Ocultar Todas as Respostas</button>
+        
+        <h2>Fundamentos Legais e Normativos da Educação</h2>
+        
+        <div class="question">
+            <div class="question-number">1. De acordo com a LDB (Lei nº 9.394/96), a educação básica é composta por:</div>
+            <div class="topic">Tópico: LDB - Lei nº 9.394/96</div>
+            <button class="show-answer" onclick="toggleAnswer(1)">Mostrar Resposta</button>
+            <div class="answer" id="answer1">Educação infantil, ensino fundamental e ensino médio.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">2. O Plano Nacional de Educação (PNE) estabelece diretrizes, metas e estratégias para a política educacional por um período de:</div>
+            <div class="topic">Tópico: Plano Nacional de Educação (PNE)</div>
+            <button class="show-answer" onclick="toggleAnswer(2)">Mostrar Resposta</button>
+            <div class="answer" id="answer2">10 anos (vigência 2014-2024).</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">3. Segundo o Estatuto da Criança e do Adolescente (ECA), é dever da família, da comunidade, da sociedade em geral e do poder público assegurar à criança e ao adolescente, com absoluta prioridade, o direito à:</div>
+            <div class="topic">Tópico: ECA - Lei nº 8.069/90</div>
+            <button class="show-answer" onclick="toggleAnswer(3)">Mostrar Resposta</button>
+            <div class="answer" id="answer3">Vida, saúde, alimentação, educação, esporte, lazer, profissionalização, cultura, dignidade, respeito, liberdade e convivência familiar e comunitária.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">4. As Diretrizes Curriculares Nacionais para a Educação Especial na perspectiva da educação inclusiva foram estabelecidas pela Resolução CNE/CEB nº 4/2009 e têm como princípio:</div>
+            <div class="topic">Tópico: Marcos legais da educação inclusiva e especial</div>
+            <button class="show-answer" onclick="toggleAnswer(4)">Mostrar Resposta</button>
+            <div class="answer" id="answer4">A garantia do direito de todos à educação, com acesso, participação e aprendizagem no ensino regular.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">5. De acordo com a LDB, a educação escolar compõe-se de:</div>
+            <div class="topic">Tópico: LDB - Lei nº 9.394/96</div>
+            <button class="show-answer" onclick="toggleAnswer(5)">Mostrar Resposta</button>
+            <div class="answer" id="answer5">Educação básica (formada pela educação infantil, ensino fundamental e ensino médio) e educação superior.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">6. O PNE (2014-2024) estabelece 20 metas que abrangem desde a educação infantil até a pós-graduação. A meta 1 trata especificamente de:</div>
+            <div class="topic">Tópico: Plano Nacional de Educação (PNE)</div>
+            <button class="show-answer" onclick="toggleAnswer(6)">Mostrar Resposta</button>
+            <div class="answer" id="answer6">Universalizar, até 2016, a educação infantil na pré-escola para as crianças de 4 a 5 anos de idade e ampliar a oferta de educação infantil em creches para atender, no mínimo, 50% das crianças de até 3 anos até o final da vigência do PNE.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">7. Segundo o ECA, considera-se criança a pessoa até:</div>
+            <div class="topic">Tópico: ECA - Lei nº 8.069/90</div>
+            <button class="show-answer" onclick="toggleAnswer(7)">Mostrar Resposta</button>
+            <div class="answer" id="answer7">12 (doze) anos de idade incompletos.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">8. A Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva (2008) tem como objetivo assegurar a inclusão escolar de alunos com deficiência, transtornos globais do desenvolvimento e altas habilidades/superdotação, orientando os sistemas de ensino para garantir:</div>
+            <div class="topic">Tópico: Marcos legais da educação inclusiva e especial</div>
+            <button class="show-answer" onclick="toggleAnswer(8)">Mostrar Resposta</button>
+            <div class="answer" id="answer8">Acesso, participação e aprendizagem no ensino regular, com oferta do atendimento educacional especializado.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">9. De acordo com a LDB, os currículos do ensino fundamental e médio devem ter uma base nacional comum, a ser complementada, em cada sistema de ensino e estabelecimento escolar, por uma parte diversificada, exigida pelas características regionais e locais da sociedade, da cultura, da economia e da clientela. Esta determinação está prevista no artigo:</div>
+            <div class="topic">Tópico: LDB - Lei nº 9.394/96</div>
+            <button class="show-answer" onclick="toggleAnswer(9)">Mostrar Resposta</button>
+            <div class="answer" id="answer9">Artigo 26.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">10. O PNE estabelece que, até o final de sua vigência, o investimento público em educação pública deverá ser equivalente a:</div>
+            <div class="topic">Tópico: Plano Nacional de Educação (PNE)</div>
+            <button class="show-answer" onclick="toggleAnswer(10)">Mostrar Resposta</button>
+            <div class="answer" id="answer10">10% do Produto Interno Bruto (PIB).</div>
+        </div>
+        
+        <h2>Currículos e Documentos Orientadores</h2>
+        
+        <div class="question">
+            <div class="question-number">11. A Base Nacional Comum Curricular (BNCC) está organizada em quantas competências gerais?</div>
+            <div class="topic">Tópico: Base Nacional Comum Curricular (BNCC)</div>
+            <button class="show-answer" onclick="toggleAnswer(11)">Mostrar Resposta</button>
+            <div class="answer" id="answer11">10 competências gerais.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">12. A Proposta Curricular de Santa Catarina está organizada em eixos estruturantes. Qual dos seguintes NÃO é um eixo estruturante dessa proposta?</div>
+            <div class="topic">Tópico: Proposta Curricular de Santa Catarina</div>
+            <button class="show-answer" onclick="toggleAnswer(12)">Mostrar Resposta</button>
+            <div class="answer" id="answer12">Os eixos estruturantes são: Interação, Processos de Ensino e Aprendizagem, e Avaliação. Qualquer outro mencionado que não seja esses três não faz parte da proposta.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">13. A BNCC estabelece que a educação básica deve visar à formação e ao desenvolvimento humano global, o que implica compreender, utilizar e criar tecnologias digitais de informação e comunicação de forma crítica, significativa, reflexiva e ética. Esta é a descrição de qual competência geral?</div>
+            <div class="topic">Tópico: Base Nacional Comum Curricular (BNCC)</div>
+            <button class="show-answer" onclick="toggleAnswer(13)">Mostrar Resposta</button>
+            <div class="answer" id="answer13">Competência 5: Compreender, utilizar e criar tecnologias digitais de informação e comunicação de forma crítica, significativa, reflexiva e ética nas diversas práticas sociais (incluindo as escolares) para se comunicar, acessar e disseminar informações, produzir conhecimentos, resolver problemas e exercer protagonismo e autoria na vida pessoal e coletiva.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">14. A Proposta Curricular de Santa Catarina tem como um de seus pressupostos teóricos a:</div>
+            <div class="topic">Tópico: Proposta Curricular de Santa Catarina</div>
+            <button class="show-answer" onclick="toggleAnswer(14)">Mostrar Resposta</button>
+            <div class="answer" id="answer14">Perspectiva histórico-cultural, com base em Vygotsky.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">15. A articulação curricular entre etapas e modalidades de ensino pressupõe:</div>
+            <div class="topic">Tópico: Integração e articulação curricular</div>
+            <button class="show-answer" onclick="toggleAnswer(15)">Mostrar Resposta</button>
+            <div class="answer" id="answer15">A continuidade e o progresso das aprendizagens ao longo da trajetória escolar, garantindo a organicidade do processo educativo.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">16. A BNCC está organizada em áreas de conhecimento. Qual das seguintes NÃO é uma área de conhecimento da BNCC?</div>
+            <div class="topic">Tópico: Base Nacional Comum Curricular (BNCC)</div>
+            <button class="show-answer" onclick="toggleAnswer(16)">Mostrar Resposta</button>
+            <div class="answer" id="answer16">As áreas de conhecimento da BNCC são: Linguagens, Matemática, Ciências da Natureza e Ciências Humanas. Qualquer outra área mencionada que não seja essas quatro não faz parte da organização da BNCC.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">17. A Proposta Curricular de Santa Catarina destaca a importância da contextualização como princípio educativo. Isso significa que:</div>
+            <div class="topic">Tópico: Proposta Curricular de Santa Catarina</div>
+            <button class="show-answer" onclick="toggleAnswer(17)">Mostrar Resposta</button>
+            <div class="answer" id="answer17">Os conhecimentos devem ser relacionados com a realidade dos estudantes, considerando seus saberes prévios e experiências culturais.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">18. A integração curricular entre etapas e modalidades de ensino tem como objetivo principal:</div>
+            <div class="topic">Tópico: Integração e articulação curricular</div>
+            <button class="show-answer" onclick="toggleAnswer(18)">Mostrar Resposta</button>
+            <div class="answer" id="answer18">Garantir a continuidade e a progressão das aprendizagens, evitando rupturas e fragmentação no percurso escolar dos estudantes.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">19. A BNCC estabelece que as aprendizagens essenciais definidas devem garantir aos estudantes o desenvolvimento de dez competências gerais, que concorrem para a formação humana integral e construção de uma sociedade justa, democrática e inclusiva. Essas competências estão articuladas aos:</div>
+            <div class="topic">Tópico: Base Nacional Comum Curricular (BNCC)</div>
+            <button class="show-answer" onclick="toggleAnswer(19)">Mostrar Resposta</button>
+            <div class="answer" id="answer19">Direitos de Aprendizagem e Desenvolvimento.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">20. A Proposta Curricular de Santa Catarina orienta que as práticas pedagógicas devem considerar a diversidade dos estudantes, promovendo:</div>
+            <div class="topic">Tópico: Proposta Curricular de Santa Catarina</div>
+            <button class="show-answer" onclick="toggleAnswer(20)">Mostrar Resposta</button>
+            <div class="answer" id="answer20">A equidade no acesso, na participação e na aprendizagem, com respeito às diferenças e singularidades.</div>
+        </div>
+        
+        <h2>Gestão Democrática e Princípios da Administração Pública</h2>
+        
+        <div class="question">
+            <div class="question-number">21. Os princípios constitucionais da administração pública estão previstos no artigo 37 da Constituição Federal. São eles:</div>
+            <div class="topic">Tópico: Princípios constitucionais da administração pública</div>
+            <button class="show-answer" onclick="toggleAnswer(21)">Mostrar Resposta</button>
+            <div class="answer" id="answer21">Legalidade, impessoalidade, moralidade, publicidade e eficiência.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">22. A gestão democrática na educação pressupõe a participação da comunidade escolar e local na definição e implementação das políticas educacionais. Um dos mecanismos de participação previstos na LDB é:</div>
+            <div class="topic">Tópico: Gestão democrática na educação</div>
+            <button class="show-answer" onclick="toggleAnswer(22)">Mostrar Resposta</button>
+            <div class="answer" id="answer22">Os conselhos escolares, a eleição de diretores e a elaboração participativa do projeto político-pedagógico.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">23. O princípio da impessoalidade na administração pública significa que:</div>
+            <div class="topic">Tópico: Princípios constitucionais da administração pública</div>
+            <button class="show-answer" onclick="toggleAnswer(23)">Mostrar Resposta</button>
+            <div class="answer" id="answer23">Os atos administrativos devem ser praticados sem distinção de pessoas, visando apenas ao interesse público.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">24. As instâncias colegiadas na escola, como o conselho escolar, têm como função:</div>
+            <div class="topic">Tópico: Gestão democrática na educação</div>
+            <button class="show-answer" onclick="toggleAnswer(24)">Mostrar Resposta</button>
+            <div class="answer" id="answer24">Deliberar sobre questões pedagógicas, administrativas e financeiras da escola, com participação de representantes de todos os segmentos da comunidade escolar.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">25. A ética profissional no serviço público está relacionada com:</div>
+            <div class="topic">Tópico: Ética profissional no serviço público</div>
+            <button class="show-answer" onclick="toggleAnswer(25)">Mostrar Resposta</button>
+            <div class="answer" id="answer25">A conduta honesta, transparente e responsável do servidor, pautada nos valores democráticos e no interesse público.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">26. O princípio da publicidade na administração pública determina que:</div>
+            <div class="topic">Tópico: Princípios constitucionais da administração pública</div>
+            <button class="show-answer" onclick="toggleAnswer(26)">Mostrar Resposta</button>
+            <div class="answer" id="answer26">Os atos administrativos devem ser divulgados oficialmente, para conhecimento público e início de seus efeitos externos.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">27. A gestão democrática do ensino público, conforme estabelece a LDB, será efetivada mediante, entre outros mecanismos:</div>
+            <div class="topic">Tópico: Gestão democrática na educação</div>
+            <button class="show-answer" onclick="toggleAnswer(27)">Mostrar Resposta</button>
+            <div class="answer" id="answer27">Participação dos profissionais da educação na elaboração do projeto pedagógico da escola e a participação das comunidades escolar e local em conselhos escolares ou equivalentes.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">28. O princípio da eficiência na administração pública exige que:</div>
+            <div class="topic">Tópico: Princípios constitucionais da administração pública</div>
+            <button class="show-answer" onclick="toggleAnswer(28)">Mostrar Resposta</button>
+            <div class="answer" id="answer28">Os serviços públicos sejam prestados com qualidade, produtividade, economicidade e rapidez.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">29. As relações interpessoais no ambiente de trabalho no serviço público devem ser pautadas por:</div>
+            <div class="topic">Tópico: Relações interpessoais no ambiente de trabalho</div>
+            <button class="show-answer" onclick="toggleAnswer(29)">Mostrar Resposta</button>
+            <div class="answer" id="answer29">Respeito mútuo, cooperação, comunicação eficaz e tratamento cortês entre todos os envolvidos.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">30. O princípio da moralidade na administração pública está relacionado com:</div>
+            <div class="topic">Tópico: Princípios constitucionais da administração pública</div>
+            <button class="show-answer" onclick="toggleAnswer(30)">Mostrar Resposta</button>
+            <div class="answer" id="answer30">A conduta ética do agente público, que deve agir conforme os princípios da honestidade, lealdade e boa-fé.</div>
+        </div>
+        
+        <h2>Tecnologias Digitais e Recursos Contemporâneos</h2>
+        
+        <div class="question">
+            <div class="question-number">31. As Tecnologias Digitais da Informação e da Comunicação (TDICs) aplicadas à educação podem contribuir para:</div>
+            <div class="topic">Tópico: TDICs aplicadas à educação</div>
+            <button class="show-answer" onclick="toggleAnswer(31)">Mostrar Resposta</button>
+            <div class="answer" id="answer31">Ampliar as possibilidades de acesso à informação, diversificar estratégias de ensino e promover aprendizagens mais significativas e contextualizadas.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">32. O letramento digital na escola refere-se a:</div>
+            <div class="topic">Tópico: Letramento digital e cultura digital</div>
+            <button class="show-answer" onclick="toggleAnswer(32)">Mostrar Resposta</button>
+            <div class="answer" id="answer32">A capacidade de usar as tecnologias digitais de forma crítica, criativa e ética, para resolver problemas, comunicar-se e produzir conhecimento.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">33. A cultura digital na escola implica:</div>
+            <div class="topic">Tópico: Letramento digital e cultura digital</div>
+            <button class="show-answer" onclick="toggleAnswer(33)">Mostrar Resposta</button>
+            <div class="answer" id="answer33">A integração das tecnologias digitais às práticas pedagógicas e à gestão escolar, transformando processos de ensino e aprendizagem.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">34. Entre os desafios pedagógicos relacionados ao uso de plataformas educacionais, podemos citar:</div>
+            <div class="topic">Tópico: Recursos e plataformas educacionais</div>
+            <button class="show-answer" onclick="toggleAnswer(34)">Mostrar Resposta</button>
+            <div class="answer" id="answer34">A necessidade de formação docente, a garantia de acesso equitativo e a integração significativa ao currículo.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">35. As potencialidades pedagógicas das TDICs incluem:</div>
+            <div class="topic">Tópico: TDICs aplicadas à educação</div>
+            <button class="show-answer" onclick="toggleAnswer(35)">Mostrar Resposta</button>
+            <div class="answer" id="answer35">Personalização do ensino, ampliação de fontes de informação, desenvolvimento de projetos colaborativos e criação de ambientes de aprendizagem mais interativos.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">36. O letramento digital vai além da simples alfabetização digital porque:</div>
+            <div class="topic">Tópico: Letramento digital e cultura digital</div>
+            <button class="show-answer" onclick="toggleAnswer(36)">Mostrar Resposta</button>
+            <div class="answer" id="answer36">Envolve não apenas o domínio técnico das ferramentas, mas também a capacidade de usar essas tecnologias de forma crítica, reflexiva e contextualizada em diferentes situações sociais.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">37. A cultura digital na escola deve ser compreendida como:</div>
+            <div class="topic">Tópico: Letramento digital e cultura digital</div>
+            <button class="show-answer" onclick="toggleAnswer(37)">Mostrar Resposta</button>
+            <div class="answer" id="answer37">Um conjunto de valores, práticas e significados que se constroem a partir do uso das tecnologias digitais no contexto educacional.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">38. Entre as potencialidades dos recursos e plataformas educacionais, destaca-se:</div>
+            <div class="topic">Tópico: Recursos e plataformas educacionais</div>
+            <button class="show-answer" onclick="toggleAnswer(38)">Mostrar Resposta</button>
+            <div class="answer" id="answer38">A possibilidade de criar ambientes de aprendizagem mais flexíveis, interativos e personalizados, que atendam às diferentes necessidades dos estudantes.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">39. O uso das TDICs na educação exige do professor:</div>
+            <div class="topic">Tópico: TDICs aplicadas à educação</div>
+            <button class="show-answer" onclick="toggleAnswer(39)">Mostrar Resposta</button>
+            <div class="answer" id="answer39">Não apenas competências técnicas, mas principalmente pedagógicas, para integrar as tecnologias de forma significativa ao processo de ensino e aprendizagem.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">40. Os desafios relacionados à implementação de recursos e plataformas educacionais incluem:</div>
+            <div class="topic">Tópico: Recursos e plataformas educacionais</div>
+            <button class="show-answer" onclick="toggleAnswer(40)">Mostrar Resposta</button>
+            <div class="answer" id="answer40">A infraestrutura tecnológica adequada, a formação continuada dos professores, a garantia de acesso equitativo e a integração curricular significativa.</div>
+        </div>
+        
+        <h2>Diversidade, Direitos Humanos e Saúde na Escola</h2>
+        
+        <div class="question">
+            <div class="question-number">41. A educação em direitos humanos tem como objetivo:</div>
+            <div class="topic">Tópico: Educação em direitos humanos</div>
+            <button class="show-answer" onclick="toggleAnswer(41)">Mostrar Resposta</button>
+            <div class="answer" id="answer41">Promover o respeito à dignidade humana, a valorização das diferenças e o exercício da cidadania democrática.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">42. A Lei nº 10.639/03 alterou a LDB para incluir no currículo oficial da Rede de Ensino a obrigatoriedade da temática:</div>
+            <div class="topic">Tópico: Educação para as relações étnico-raciais</div>
+            <button class="show-answer" onclick="toggleAnswer(42)">Mostrar Resposta</button>
+            <div class="answer" id="answer42">História e Cultura Afro-Brasileira.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">43. A diversidade étnico-racial como princípio formativo significa que:</div>
+            <div class="topic">Tópico: Diversidade étnico-racial</div>
+            <button class="show-answer" onclick="toggleAnswer(43)">Mostrar Resposta</button>
+            <div class="answer" id="answer43">As diferenças étnico-raciais devem ser valorizadas e incorporadas ao currículo e às práticas pedagógicas, combatendo o racismo e promovendo a igualdade.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">44. A saúde mental no contexto escolar envolve ações de:</div>
+            <div class="topic">Tópico: Saúde mental no contexto escolar</div>
+            <button class="show-answer" onclick="toggleAnswer(44)">Mostrar Resposta</button>
+            <div class="answer" id="answer44">Acolhimento, escuta qualificada, prevenção de agravos e promoção do bem-estar emocional de estudantes e profissionais.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">45. As competências socioemocionais, como autoconhecimento e autorregulação, são importantes na escola porque:</div>
+            <div class="topic">Tópico: Competências socioemocionais</div>
+            <button class="show-answer" onclick="toggleAnswer(45)">Mostrar Resposta</button>
+            <div class="answer" id="answer45">Contribuem para o desenvolvimento integral dos estudantes, melhoram o clima escolar e favorecem a aprendizagem.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">46. A educação para a cidadania pressupõe:</div>
+            <div class="topic">Tópico: Educação em direitos humanos</div>
+            <button class="show-answer" onclick="toggleAnswer(46)">Mostrar Resposta</button>
+            <div class="answer" id="answer46">A formação para o exercício consciente dos direitos e deveres, a participação social e o respeito à diversidade.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">47. A Lei nº 11.645/08 tornou obrigatório o estudo da história e cultura:</div>
+            <div class="topic">Tópico: Educação para as relações étnico-raciais</div>
+            <button class="show-answer" onclick="toggleAnswer(47)">Mostrar Resposta</button>
+            <div class="answer" id="answer47">Afro-Brasileira e Indígena.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">48. A diversidade de gênero como princípio formativo implica:</div>
+            <div class="topic">Tópico: Diversidade de gênero</div>
+            <button class="show-answer" onclick="toggleAnswer(48)">Mostrar Resposta</button>
+            <div class="answer" id="answer48">O reconhecimento e respeito às diferentes identidades de gênero, combatendo a discriminação e promovendo a equidade.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">49. O acolhimento no contexto da saúde mental escolar refere-se a:</div>
+            <div class="topic">Tópico: Saúde mental no contexto escolar</div>
+            <button class="show-answer" onclick="toggleAnswer(49)">Mostrar Resposta</button>
+            <div class="answer" id="answer49">A criação de espaços de escuta e apoio emocional, onde estudantes e profissionais possam expressar suas dificuldades e receber orientação.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">50. A empatia, como competência socioemocional, é importante nas relações escolares porque:</div>
+            <div class="topic">Tópico: Competências socioemocionais</div>
+            <button class="show-answer" onclick="toggleAnswer(50)">Mostrar Resposta</button>
+            <div class="answer" id="answer50">Permite compreender as perspectivas e sentimentos dos outros, favorecendo a convivência respeitosa e a resolução pacífica de conflitos.</div>
+        </div>
+        
+        <h2>Contextos e Realidades: Mundo, Brasil e Santa Catarina</h2>
+        
+        <div class="question">
+            <div class="question-number">51. Santa Catarina se destaca no cenário nacional pela sua diversidade cultural, influenciada principalmente pela colonização:</div>
+            <div class="topic">Tópico: Aspectos culturais de Santa Catarina</div>
+            <button class="show-answer" onclick="toggleAnswer(51)">Mostrar Resposta</button>
+            <div class="answer" id="answer51">Europeia, especialmente alemã, italiana, portuguesa e açoriana.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">52. No contexto econômico brasileiro contemporâneo, Santa Catarina se destaca por:</div>
+            <div class="topic">Tópico: Aspectos econômicos de Santa Catarina</div>
+            <button class="show-answer" onclick="toggleAnswer(52)">Mostrar Resposta</button>
+            <div class="answer" id="answer52">Sua economia diversificada, com forte presença nos setores industrial, de serviços e agropecuário, além de ser um dos estados com melhor índice de desenvolvimento humano.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">53. A região do Vale do Itajaí, onde se localiza a FURB, tem importância econômica para Santa Catarina principalmente por:</div>
+            <div class="topic">Tópico: Aspectos econômicos de Santa Catarina</div>
+            <button class="show-answer" onclick="toggleAnswer(53)">Mostrar Resposta</button>
+            <div class="answer" id="answer53">Sua forte industrialização, especialmente nos setores têxtil, vestuário e metal-mecânico, além do comércio e serviços.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">54. No cenário político brasileiro contemporâneo, um dos principais desafios tem sido:</div>
+            <div class="topic">Tópico: Aspectos políticos do Brasil</div>
+            <button class="show-answer" onclick="toggleAnswer(54)">Mostrar Resposta</button>
+            <div class="answer" id="answer54">O fortalecimento das instituições democráticas e o combate à polarização política.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">55. As transformações sociais no mundo contemporâneo têm sido marcadas por:</div>
+            <div class="topic">Tópico: Aspectos sociais mundiais</div>
+            <button class="show-answer" onclick="toggleAnswer(55)">Mostrar Resposta</button>
+            <div class="answer" id="answer55">Processos de globalização, migrações em massa, aumento das desigualdades e lutas por reconhecimento de direitos de grupos historicamente marginalizados.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">56. A geografia de Santa Catarina é marcada por diferentes regiões. A região onde se localiza Blumenau é conhecida como:</div>
+            <div class="topic">Tópico: Aspectos geográficos de Santa Catarina</div>
+            <button class="show-answer" onclick="toggleAnswer(56)">Mostrar Resposta</button>
+            <div class="answer" id="answer56">Vale do Itajaí.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">57. No contexto histórico brasileiro, a redemocratização do país ocorreu na década de:</div>
+            <div class="topic">Tópico: Aspectos históricos do Brasil</div>
+            <button class="show-answer" onclick="toggleAnswer(57)">Mostrar Resposta</button>
+            <div class="answer" id="answer57">1980, com o fim do regime militar e a promulgação da Constituição Federal de 1988.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">58. As mudanças climáticas representam um desafio global contemporâneo que tem impactado especialmente:</div>
+            <div class="topic">Tópico: Aspectos ambientais mundiais</div>
+            <button class="show-answer" onclick="toggleAnswer(58)">Mostrar Resposta</button>
+            <div class="answer" id="answer58">Populações vulneráveis, ecossistemas frágeis e a segurança alimentar e hídrica em diversas regiões do planeta.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">59. A cultura catarinense é conhecida por suas festas típicas, como a Oktoberfest, que reflete a influência:</div>
+            <div class="topic">Tópico: Aspectos culturais de Santa Catarina</div>
+            <button class="show-answer" onclick="toggleAnswer(59)">Mostrar Resposta</button>
+            <div class="answer" id="answer59">Alemã na colonização do estado.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">60. No contexto econômico mundial, a globalização tem resultado em:</div>
+            <div class="topic">Tópico: Aspectos econômicos mundiais</div>
+            <button class="show-answer" onclick="toggleAnswer(60)">Mostrar Resposta</button>
+            <div class="answer" id="answer60">Maior integração dos mercados, fluxos intensificados de capitais, informações e pessoas, mas também em aumento das desigualdades e desafios à soberania nacional.</div>
+        </div>
+        
+        <h2>Questões Adicionais - Tópicos Diversos</h2>
+        
+        <div class="question">
+            <div class="question-number">61. De acordo com a LDB, a educação infantil, primeira etapa da educação básica, tem como finalidade:</div>
+            <div class="topic">Tópico: LDB - Lei nº 9.394/96</div>
+            <button class="show-answer" onclick="toggleAnswer(61)">Mostrar Resposta</button>
+            <div class="answer" id="answer61">O desenvolvimento integral da criança de até 5 anos, em seus aspectos físico, psicológico, intelectual e social, complementando a ação da família e da comunidade.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">62. O PNE estabelece diretrizes para a superação das desigualdades educacionais, com ênfase na promoção da:</div>
+            <div class="topic">Tópico: Plano Nacional de Educação (PNE)</div>
+            <button class="show-answer" onclick="toggleAnswer(62)">Mostrar Resposta</button>
+            <div class="answer" id="answer62">Cidadania e na erradicação de todas as formas de discriminação.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">63. Segundo o ECA, é dever do Estado assegurar à criança e ao adolescente:</div>
+            <div class="topic">Tópico: ECA - Lei nº 8.069/90</div>
+            <button class="show-answer" onclick="toggleAnswer(63)">Mostrar Resposta</button>
+            <div class="answer" id="answer63">Ensino fundamental, obrigatório e gratuito, inclusive para os que a ele não tiveram acesso na idade própria.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">64. A educação especial na perspectiva da educação inclusiva deve assegurar:</div>
+            <div class="topic">Tópico: Marcos legais da educação inclusiva e especial</div>
+            <button class="show-answer" onclick="toggleAnswer(64)">Mostrar Resposta</button>
+            <div class="answer" id="answer64">Sistemas educacionais inclusivos em todos os níveis, com tranversalidade da educação especial desde a educação infantil até a educação superior.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">65. A BNCC estabelece que as aprendizagens essenciais são definidas como:</div>
+            <div class="topic">Tópico: Base Nacional Comum Curricular (BNCC)</div>
+            <button class="show-answer" onclick="toggleAnswer(65)">Mostrar Resposta</button>
+            <div class="answer" id="answer65">Conjuntos de conhecimentos, habilidades, atitudes e valores essenciais para o desenvolvimento dos estudantes em cada etapa da educação básica.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">66. A Proposta Curricular de Santa Catarina tem como um de seus eixos estruturantes a:</div>
+            <div class="topic">Tópico: Proposta Curricular de Santa Catarina</div>
+            <button class="show-answer" onclick="toggleAnswer(66)">Mostrar Resposta</button>
+            <div class="answer" id="answer66">Interação, entendida como processo de constituição do sujeito por meio das relações sociais.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">67. A articulação curricular entre etapas e modalidades de ensino visa garantir:</div>
+            <div class="topic">Tópico: Integração e articulação curricular</div>
+            <button class="show-answer" onclick="toggleAnswer(67)">Mostrar Resposta</button>
+            <div class="answer" id="answer67">A progressão coerente das aprendizagens, evitando rupturas e garantindo a continuidade do processo educativo.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">68. O princípio da legalidade na administração pública determina que:</div>
+            <div class="topic">Tópico: Princípios constitucionais da administração pública</div>
+            <button class="show-answer" onclick="toggleAnswer(68)">Mostrar Resposta</button>
+            <div class="answer" id="answer68">O administrador público está rigidamente vinculado à lei, só podendo fazer o que a lei expressamente autoriza.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">69. A gestão democrática na educação é um princípio constitucional estabelecido no artigo:</div>
+            <div class="topic">Tópico: Gestão democrática na educação</div>
+            <button class="show-answer" onclick="toggleAnswer(69)">Mostrar Resposta</button>
+            <div class="answer" id="answer69">Artigo 206, inciso VI da Constituição Federal.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">70. A ética profissional no serviço público está relacionada com os valores de:</div>
+            <div class="topic">Tópico: Ética profissional no serviço público</div>
+            <button class="show-answer" onclick="toggleAnswer(70)">Mostrar Resposta</button>
+            <div class="answer" id="answer70">Honestidade, imparcialidade, responsabilidade, transparência e prestação de contas à sociedade.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">71. As TDICs podem contribuir para a personalização do ensino, permitindo:</div>
+            <div class="topic">Tópico: TDICs aplicadas à educação</div>
+            <button class="show-answer" onclick="toggleAnswer(71)">Mostrar Resposta</button>
+            <div class="answer" id="answer71">Adaptar o ritmo, o conteúdo e as estratégias de aprendizagem às necessidades e interesses específicos de cada estudante.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">72. O letramento digital envolve a capacidade de:</div>
+            <div class="topic">Tópico: Letramento digital e cultura digital</div>
+            <button class="show-answer" onclick="toggleAnswer(72)">Mostrar Resposta</button>
+            <div class="answer" id="answer72">Utilizar as tecnologias digitais de forma crítica, criativa e ética para resolver problemas, comunicar ideias e produzir conhecimento em diferentes contextos.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">73. A cultura digital na escola exige a reconfiguração:</div>
+            <div class="topic">Tópico: Letramento digital e cultura digital</div>
+            <button class="show-answer" onclick="toggleAnswer(73)">Mostrar Resposta</button>
+            <div class="answer" id="answer73">Dos espaços, tempos, relações e práticas pedagógicas, integrando as tecnologias de forma transversal ao currículo.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">74. Os recursos e plataformas educacionais podem facilitar:</div>
+            <div class="topic">Tópico: Recursos e plataformas educacionais</div>
+            <button class="show-answer" onclick="toggleAnswer(74)">Mostrar Resposta</button>
+            <div class="answer" id="answer74">A colaboração entre estudantes e professores, o acesso a recursos diversificados e o acompanhamento personalizado da aprendizagem.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">75. A educação em direitos humanos visa promover:</div>
+            <div class="topic">Tópico: Educação em direitos humanos</div>
+            <button class="show-answer" onclick="toggleAnswer(75)">Mostrar Resposta</button>
+            <div class="answer" id="answer75">A formação de sujeitos de direitos, capazes de reconhecer e lutar pela garantia dos direitos humanos para todos.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">76. A Lei nº 10.639/03 representa um marco na educação brasileira porque:</div>
+            <div class="topic">Tópico: Educação para as relações étnico-raciais</div>
+            <button class="show-answer" onclick="toggleAnswer(76)">Mostrar Resposta</button>
+            <div class="answer" id="answer76">Reconhece a importância da história e cultura afro-brasileira no currículo escolar, combatendo o racismo e promovendo a igualdade racial.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">77. A diversidade sociocultural como princípio formativo implica:</div>
+            <div class="topic">Tópico: Diversidade sociocultural</div>
+            <button class="show-answer" onclick="toggleAnswer(77)">Mostrar Resposta</button>
+            <div class="answer" id="answer77">Valorizar e incorporar as diferentes expressões culturais, saberes e experiências dos estudantes nos processos educativos.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">78. A prevenção no contexto da saúde mental escolar envolve:</div>
+            <div class="topic">Tópico: Saúde mental no contexto escolar</div>
+            <button class="show-answer" onclick="toggleAnswer(78)">Mostrar Resposta</button>
+            <div class="answer" id="answer78">Ações que promovem o bem-estar emocional, previnem o adoecimento mental e criam ambientes escolares acolhedores e inclusivos.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">79. As habilidades sociais, como competências socioemocionais, são importantes porque:</div>
+            <div class="topic">Tópico: Competências socioemocionais</div>
+            <button class="show-answer" onclick="toggleAnswer(79)">Mostrar Resposta</button>
+            <div class="answer" id="answer79">Favorecem a convivência respeitosa, a resolução de conflitos e a construção de relações interpessoais saudáveis.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">80. Santa Catarina possui características geográficas distintas, incluindo:</div>
+            <div class="topic">Tópico: Aspectos geográficos de Santa Catarina</div>
+            <button class="show-answer" onclick="toggleAnswer(80)">Mostrar Resposta</button>
+            <div class="answer" id="answer80">Litoral com diversas baías e enseadas, planície litorânea, serra geral com altitudes elevadas e o planalto ocidental.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">81. No contexto histórico de Santa Catarina, a colonização europeia trouxe influências de diferentes países, incluindo:</div>
+            <div class="topic">Tópico: Aspectos históricos de Santa Catarina</div>
+            <button class="show-answer" onclick="toggleAnswer(81)">Mostrar Resposta</button>
+            <div class="answer" id="answer81">Portugal (com os açorianos), Alemanha, Itália, Polônia e outros países europeus.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">82. A economia catarinense é diversificada, com destaque para os setores de:</div>
+            <div class="topic">Tópico: Aspectos econômicos de Santa Catarina</div>
+            <button class="show-answer" onclick="toggleAnswer(82)">Mostrar Resposta</button>
+            <div class="answer" id="answer82">Indústria (têxtil, vestuário, metal-mecânica, cerâmica), agropecuária (suínos, aves, maçã), comércio e serviços (turismo).</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">83. No cenário político mundial contemporâneo, observa-se a ascensão de:</div>
+            <div class="topic">Tópico: Aspectos políticos mundiais</div>
+            <button class="show-answer" onclick="toggleAnswer(83)">Mostrar Resposta</button>
+            <div class="answer" id="answer83">Movimentos nacionalistas e populistas, além de tensões geopolíticas entre potências tradicionais e emergentes.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">84. As transformações culturais no Brasil contemporâneo têm sido marcadas por:</div>
+            <div class="topic">Tópico: Aspectos culturais do Brasil</div>
+            <button class="show-answer" onclick="toggleAnswer(84)">Mostrar Resposta</button>
+            <div class="answer" id="answer84">Maior visibilidade das culturas populares e periféricas, lutas por reconhecimento de identidades diversas e tensionamentos entre tradição e modernidade.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">85. Os desafios sociais no mundo contemporâneo incluem:</div>
+            <div class="topic">Tópico: Aspectos sociais mundiais</div>
+            <button class="show-answer" onclick="toggleAnswer(85)">Mostrar Resposta</button>
+            <div class="answer" id="answer85">Desigualdades socioeconômicas, crises migratórias, mudanças climáticas e violações de direitos humanos.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">86. A LDB estabelece que a educação escolar deverá vincular-se ao mundo do trabalho e à prática social. Esta determinação está relacionada com:</div>
+            <div class="topic">Tópico: LDB - Lei nº 9.394/96</div>
+            <button class="show-answer" onclick="toggleAnswer(86)">Mostrar Resposta</button>
+            <div class="answer" id="answer86">A preparação para o exercício da cidadania e qualificação para o trabalho, conforme estabelece o artigo 1º da LDB.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">87. O PNE estabelece metas para a formação e valorização dos profissionais da educação, incluindo a garantia de:</div>
+            <div class="topic">Tópico: Plano Nacional de Educação (PNE)</div>
+            <button class="show-answer" onclick="toggleAnswer(87)">Mostrar Resposta</button>
+            <div class="answer" id="answer87">Planos de Carreira, remuneração adequada e formação inicial e continuada de qualidade.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">88. O ECA estabelece que a criança e o adolescente têm direito à educação, visando ao pleno desenvolvimento de sua pessoa, preparo para o exercício da cidadania e qualificação para o trabalho. Esta determinação está prevista no artigo:</div>
+            <div class="topic">Tópico: ECA - Lei nº 8.069/90</div>
+            <button class="show-answer" onclick="toggleAnswer(88)">Mostrar Resposta</button>
+            <div class="answer" id="answer88">Artigo 53.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">89. A educação inclusiva pressupõe a transformação dos sistemas educacionais para:</div>
+            <div class="topic">Tópico: Marcos legais da educação inclusiva e especial</div>
+            <button class="show-answer" onclick="toggleAnswer(89)">Mostrar Resposta</button>
+            <div class="answer" id="answer89">Eliminar barreiras que impedem o acesso, a participação e a aprendizagem de todos os estudantes, respeitando suas diferenças e necessidades.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">90. A BNCC organiza as aprendizagens essenciais em unidades temáticas, objetos de conhecimento e habilidades. Esta organização visa garantir:</div>
+            <div class="topic">Tópico: Base Nacional Comum Curricular (BNCC)</div>
+            <button class="show-answer" onclick="toggleAnswer(90)">Mostrar Resposta</button>
+            <div class="answer" id="answer90">A progressão das aprendizagens ao longo da educação básica, com clareza sobre o que os estudantes devem aprender em cada etapa.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">91. A Proposta Curricular de Santa Catarina orienta que as práticas pedagógicas devem ser desenvolvidas com base em:</div>
+            <div class="topic">Tópico: Proposta Curricular de Santa Catarina</div>
+            <button class="show-answer" onclick="toggleAnswer(91)">Mostrar Resposta</button>
+            <div class="answer" id="answer91">Princípios como a contextualização, a interdisciplinaridade, a problematização e a pesquisa.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">92. A articulação curricular entre etapas e modalidades de ensino requer:</div>
+            <div class="topic">Tópico: Integração e articulação curricular</div>
+            <button class="show-answer" onclick="toggleAnswer(92)">Mostrar Resposta</button>
+            <div class="answer" id="answer92">Trabalho colaborativo entre os profissionais da educação, planejamento conjunto e acompanhamento do percurso dos estudantes.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">93. Os princípios constitucionais da administração pública aplicam-se:</div>
+            <div class="topic">Tópico: Princípios constitucionais da administração pública</div>
+            <button class="show-answer" onclick="toggleAnswer(93)">Mostrar Resposta</button>
+            <div class="answer" id="answer93">A todos os órgãos e entidades da administração pública direta e indireta, em todas as esferas de governo.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">94. A gestão democrática na educação é efetivada mediante a participação dos profissionais da educação na elaboração do projeto pedagógico da escola e das comunidades escolar e local em:</div>
+            <div class="topic">Tópico: Gestão democrática na educação</div>
+            <button class="show-answer" onclick="toggleAnswer(94)">Mostrar Resposta</button>
+            <div class="answer" id="answer94">Conselhos escolares ou equivalentes, conforme estabelece o artigo 14 da LDB.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">95. As relações interpessoais no ambiente de trabalho no serviço público devem ser pautadas pelo respeito à:</div>
+            <div class="topic">Tópico: Relações interpessoais no ambiente de trabalho</div>
+            <button class="show-answer" onclick="toggleAnswer(95)">Mostrar Resposta</button>
+            <div class="answer" id="answer95">Dignidade da pessoa humana, à diversidade e aos princípios constitucionais da administração pública.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">96. As TDICs podem contribuir para a criação de ambientes de aprendizagem:</div>
+            <div class="topic">Tópico: TDICs aplicadas à educação</div>
+            <button class="show-answer" onclick="toggleAnswer(96)">Mostrar Resposta</button>
+            <div class="answer" id="answer96">Mais interativos, colaborativos e significativos, que favoreçam a autonomia e o protagonismo dos estudantes.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">97. O letramento digital é uma condição para a plena participação na sociedade contemporânea porque:</div>
+            <div class="topic">Tópico: Letramento digital e cultura digital</div>
+            <button class="show-answer" onclick="toggleAnswer(97)">Mostrar Resposta</button>
+            <div class="answer" id="answer97">As tecnologias digitais estão presentes em todas as esferas da vida social, profissional e cultural.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">98. A cultura digital na escola implica a redefinição dos papéis de:</div>
+            <div class="topic">Tópico: Letramento digital e cultura digital</div>
+            <button class="show-answer" onclick="toggleAnswer(98)">Mostrar Resposta</button>
+            <div class="answer" id="answer98">Estudantes e professores, que passam a ser produtores de conhecimento e mediadores de aprendizagem, respectivamente.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">99. Os recursos e plataformas educacionais oferecem possibilidades para:</div>
+            <div class="topic">Tópico: Recursos e plataformas educacionais</div>
+            <button class="show-answer" onclick="toggleAnswer(99)">Mostrar Resposta</button>
+            <div class="answer" id="answer99">Ampliar o acesso à informação, diversificar as estratégias de ensino e promover aprendizagens mais significativas.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">100. A educação em direitos humanos e para a cidadania deve permear todo o currículo escolar, visando à formação de sujeitos:</div>
+            <div class="topic">Tópico: Educação em direitos humanos</div>
+            <button class="show-answer" onclick="toggleAnswer(100)">Mostrar Resposta</button>
+            <div class="answer" id="answer100">Críticos, participativos e comprometidos com a construção de uma sociedade mais justa, democrática e igualitária.</div>
+        </div>
+        
+        <footer>
+            <p>Lista de questões para estudo - Conhecimentos Gerais para Concursos FURB</p>
+        </footer>
+    </div>
+
+    <script>
+        function toggleAnswer(number) {
+            const answer = document.getElementById(`answer${number}`);
+            const button = event.target;
+            
+            if (answer.style.display === 'block') {
+                answer.style.display = 'none';
+                button.textContent = 'Mostrar Resposta';
+            } else {
+                answer.style.display = 'block';
+                button.textContent = 'Ocultar Resposta';
+            }
+        }
+        
+        function toggleAllAnswers() {
+            const answers = document.querySelectorAll('.answer');
+            const buttons = document.querySelectorAll('.show-answer');
+            const toggleButton = document.querySelector('.toggle-all');
+            
+            const allHidden = Array.from(answers).every(answer => answer.style.display === 'none' || answer.style.display === '');
+            
+            if (allHidden) {
+                // Mostrar todas as respostas
+                answers.forEach(answer => {
+                    answer.style.display = 'block';
+                });
+                buttons.forEach(button => {
+                    button.textContent = 'Ocultar Resposta';
+                });
+                toggleButton.textContent = 'Ocultar Todas as Respostas';
+            } else {
+                // Ocultar todas as respostas
+                answers.forEach(answer => {
+                    answer.style.display = 'none';
+                });
+                buttons.forEach(button => {
+                    button.textContent = 'Mostrar Resposta';
+                });
+                toggleButton.textContent = 'Mostrar Todas as Respostas';
+            }
+        }
+    </script>
+</body>
+</html>
